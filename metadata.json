@@ -1,0 +1,6 @@
+{
+  "name": "Emulador de Nintendo 64",
+  "description": "Um emulador completo de Nintendo 64 rodando diretamente no navegador com HTML5 e WebAssembly. Carregue seus próprios arquivos de jogos (.z64, .v64, .n64), salve o progresso, configure controles e jogue demos clássicos de Homebrew.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
